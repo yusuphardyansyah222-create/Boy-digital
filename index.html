@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b14">
+  <meta name="description" content="BOY DIGITAL — game Tap Mining. Kumpulkan BOY Gold, tingkatkan miner, dan selesaikan misi.">
+  <meta property="og:title" content="BOY DIGITAL — Tap, Mine, Upgrade">
+  <meta property="og:description" content="Masuki dunia mining BOY DIGITAL dan kumpulkan BOY Gold.">
+  <title>BOY DIGITAL — Tap • Mine • Upgrade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="beranda">
+        <span class="brand-mark">◆</span>
+        <span><b>BOY<span>DIGITAL</span></b><small>TAP • MINE • UPGRADE</small></span>
+      </a>
+      <div class="side-label">MENU UTAMA</div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-page="beranda"><span>⌂</span> Beranda</button>
+        <button class="nav-item" data-page="mining"><span>ϟ</span> Tap Mining</button>
+        <button class="nav-item" data-page="wallet"><span>▣</span> Dompet</button>
+        <button class="nav-item" data-page="leaderboard"><span>♛</span> Leaderboard</button>
+        <button class="nav-item" data-page="shop"><span>✦</span> Toko Upgrade</button>
+        <button class="nav-item" data-page="bonus"><span>🎁</span> Bonus Harian</button>
+      </nav>
+      <div class="sidebar-promo">
+        <div class="gift-art">🎁</div>
+        <b>Hadiah Harian</b>
+        <p>Masuk setiap hari dan klaim bonus koin virtual.</p>
+        <button class="btn btn-gold btn-small" data-page="bonus">Klaim Bonus</button>
+      </div>
+      <div class="side-foot"><span class="online-dot"></span> Server demo aktif <small>Versi 1.0.0</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Buka menu">☰</button>
+        <div class="mobile-brand">◆ BOY<span>DIGITAL</span></div>
+        <div class="top-spacer"></div>
+        <div class="demo-pill"><span></span> MODE DEMO</div>
+        <button class="profile" id="profileBtn"><span class="avatar">⛏️</span><span><b>Miner Pemula</b><small>Level <span id="topLevel">1</span></small></span><span>⌄</span></button>
+      </header>
+
+      <section class="page active" id="page-beranda">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="spark">✦</span> SELAMAT DATANG DI DUNIA MINING</div>
+            <h1>Tambang Digital.<br><em>Raih Level Baru.</em></h1>
+            <p>Ketuk, kumpulkan BOY Gold, dan tingkatkan perlengkapan minermu. Mulai petualanganmu hari ini!</p>
+            <button class="btn btn-gold btn-hero" data-page="mining">ϟ&nbsp; MULAI TAP MINING <span>→</span></button>
+            <div class="hero-note"><span class="online-dot"></span> Petualanganmu menunggu</div>
+          </div>
+          <div class="hero-visual">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="planet"></div>
+            <div class="crystal crystal-a"></div><div class="crystal crystal-b"></div>
+            <div class="coin coin-a">B</div><div class="coin coin-b">B</div><div class="coin coin-c">B</div>
+            <div class="miner"><div class="helmet">⌃<i></i></div><div class="face"><b>• •</b><span>⌣</span></div><div class="body-miner">⛏</div></div>
+            <div class="visual-caption">BOY GOLD <small>MINING WORLD</small></div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon gold-icon">◉</div><div><small>Total BOY Gold</small><strong id="homeBalance">0 BYG</strong><span class="positive">Saldo koin virtual</span></div></article>
+          <article class="stat-card"><div class="stat-icon purple-icon">♜</div><div><small>Level Miner</small><strong id="homeLevel">Level 1</strong><span class="positive" id="homeXp">0 / 100 XP</span></div></article>
+          <article class="stat-card"><div class="stat-icon green-icon">ϟ</div><div><small>Kekuatan Tap</small><strong id="homePower">+1 BYG</strong><span class="muted">Per ketukan</span></div></article>
+        </div>
+
+        <div class="content-grid">
+          <article class="panel leaderboard-preview">
+            <div class="panel-heading"><div><small>PERSAINGAN MINER</small><h2>Leaderboard</h2></div><button class="text-btn" data-page="leaderboard">Lihat semua →</button></div>
+            <div class="rank-row"><span class="rank gold-rank">1</span><span class="rank-avatar">🦊</span><b>GoldHunter</b><span class="rank-score">85.240 BYG</span></div>
+            <div class="rank-row"><span class="rank silver-rank">2</span><span class="rank-avatar">🚀</span><b>CryptoBoy</b><span class="rank-score">72.810 BYG</span></div>
+            <div class="rank-row"><span class="rank bronze-rank">3</span><span class="rank-avatar">🐯</span><b>MinerKing</b><span class="rank-score">64.500 BYG</span></div>
+            <div class="rank-row you"><span class="rank">—</span><span class="rank-avatar">⛏️</span><b>Kamu</b><span class="rank-score" id="leaderYou">0 BYG</span></div>
+            <p class="fine-print">Peringkat di atas adalah data contoh untuk demo.</p>
+          </article>
+          <article class="panel announcement">
+            <div class="panel-heading"><div><small>INFO TERBARU</small><h2>Pengumuman</h2></div><span class="bell">♢</span></div>
+            <div class="notice"><span class="notice-dot"></span><div><b>Selamat datang di BOY DIGITAL!</b><small>Mulai petualangan mining pertamamu.</small></div></div>
+            <div class="notice"><span class="notice-dot purple-dot"></span><div><b>Upgrade miner kamu</b><small>Power tap lebih tinggi membantu mengumpulkan koin.</small></div></div>
+            <div class="notice"><span class="notice-dot green-dot"></span><div><b>Bonus harian tersedia</b><small>Kunjungi menu bonus untuk klaim.</small></div></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="page-mining">
+        <div class="page-title"><div><div class="eyebrow">AREA PENAMBANGAN</div><h1>Tap <em>Mining</em></h1><p>Ketuk inti BOY Gold untuk mengumpulkan koin virtual.</p></div><span class="tag">● DEMO GAME</span></div>
+        <div class="mining-layout">
+          <article class="panel mining-panel">
+            <div class="mine-top"><span>⛏️ AREA MINING</span><span class="live"><i></i> SIAP</span></div>
+            <div class="mine-stage">
+              <div class="mine-glow"></div><div class="mine-crystal">◆</div>
+              <button class="tap-core" id="tapButton" aria-label="Tap untuk menambang"><span class="core-shine"></span><b> B </b><small>TAP TO MINE</small></button>
+              <div class="floating-hint" id="tapHint">KETUK UNTUK MULAI</div>
+            </div>
+            <div class="mine-bottom"><div><small>HASIL PER TAP</small><b id="tapPower">+1 BYG</b></div><div><small>TOTAL KOIN</small><b id="mineBalance">0 BYG</b></div><div><small>ENERGI</small><b>∞ <small class="muted">DEMO</small></b></div></div>
+          </article>
+          <aside class="panel progress-panel">
+            <small>PROGRES MINER</small><div class="level-big" id="mineLevel">LEVEL 1</div>
+            <div class="xp-track"><span id="xpBar"></span></div><div class="xp-label"><span id="xpText">0 XP</span><span id="xpNeed">100 XP</span></div>
+            <div class="mini-divider"></div>
+            <div class="upgrade-callout"><span>⚡</span><div><b>Perkuat alat mining</b><p>Tingkatkan power tap di toko upgrade.</p></div></div>
+            <button class="btn btn-outline full" data-page="shop">Lihat Upgrade →</button>
+            <p class="fine-print">Koin dan XP hanya data permainan pada perangkat ini.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-wallet">
+        <div class="page-title"><div><div class="eyebrow">ASET PERMAINAN</div><h1>Dompet <em>BYG</em></h1><p>Ringkasan koin virtual dan aktivitas permainanmu.</p></div><span class="tag">VIRTUAL ONLY</span></div>
+        <article class="wallet-card"><div class="wallet-label">TOTAL SALDO KOIN VIRTUAL</div><div class="wallet-total" id="walletBalance">0 <span>BYG</span></div><div class="wallet-foot"><span>◆ BOY GOLD</span><span>BUKAN UANG TUNAI</span></div></article>
+        <article class="panel history-panel"><div class="panel-heading"><div><small>AKTIVITAS</small><h2>Riwayat Koin</h2></div><button class="text-btn" id="resetBtn">Reset demo</button></div><div id="historyList" class="history-list"><div class="empty-state">Belum ada aktivitas. Mulai tap mining untuk mendapatkan BYG!</div></div></article>
+        <div class="warning-note">⚠️ BYG pada versi ini adalah poin virtual untuk bermain. Tidak memiliki nilai tunai, tidak dapat ditransfer, dijual, atau ditarik.</div>
+      </section>
+
+      <section class="page" id="page-leaderboard">
+        <div class="page-title"><div><div class="eyebrow">PAPAN PERINGKAT</div><h1>Top <em>Miner</em></h1><p>Bersaing secara sehat dan tingkatkan koleksi koin virtualmu.</p></div></div>
+        <article class="panel"><div class="leader-hero">🏆 <h2>Hall of Miners</h2><p>Peringkat contoh untuk tampilan demo BOY DIGITAL.</p></div><div id="fullLeaderboard"></div></article>
+      </section>
+
+      <section class="page" id="page-shop">
+        <div class="page-title"><div><div class="eyebrow">TOKO PERLENGKAPAN</div><h1>Upgrade <em>Miner</em></h1><p>Gunakan BYG virtual untuk meningkatkan kekuatan tap.</p></div><div class="shop-balance" id="shopBalance">0 BYG</div></div>
+        <div class="shop-grid">
+          <article class="shop-item"><div class="item-art">⛏️</div><span class="item-type">PERLENGKAPAN</span><h3>Pickaxe Perunggu</h3><p>Tambahkan +1 BYG untuk setiap tap.</p><div class="item-bottom"><b>100 BYG</b><button class="btn btn-gold btn-small buy-btn" data-cost="100" data-power="1" data-name="Pickaxe Perunggu">Beli</button></div></article>
+          <article class="shop-item"><div class="item-art purple-art">⚒️</div><span class="item-type">PERLENGKAPAN</span><h3>Pickaxe Kristal</h3><p>Tambahkan +5 BYG untuk setiap tap.</p><div class="item-bottom"><b>450 BYG</b><button class="btn btn-gold btn-small buy-btn" data-cost="450" data-power="5" data-name="Pickaxe Kristal">Beli</button></div></article>
+          <article class="shop-item"><div class="item-art blue-art">🛡️</div><span class="item-type">PERLENGKAPAN</span><h3>Armor Miner</h3><p>Tambahkan +10 BYG untuk setiap tap.</p><div class="item-bottom"><b>900 BYG</b><button class="btn btn-gold btn-small buy-btn" data-cost="900" data-power="10" data-name="Armor Miner">Beli</button></div></article>
+        </div>
+        <p class="fine-print">Item toko menggunakan koin virtual demo, bukan pembelian uang sungguhan.</p>
+      </section>
+
+      <section class="page" id="page-bonus">
+        <div class="page-title"><div><div class="eyebrow">HADIAH LOGIN</div><h1>Bonus <em>Harian</em></h1><p>Datang kembali setiap hari untuk menjaga streak permainanmu.</p></div></div>
+        <article class="panel bonus-panel"><div class="bonus-gift">🎁</div><h2>Hadiah Login Harian</h2><p>Klaim bonus 25 BYG koin virtual untuk melanjutkan petualanganmu.</p><div class="bonus-amount">+25 <small>BYG</small></div><button class="btn btn-gold" id="claimBonus">KLAIM BONUS HARI INI</button><small class="fine-print" id="bonusStatus">Bonus demo dapat diklaim satu kali per hari pada perangkat ini.</small></article>
+      </section>
+
+      <footer class="footer"><span>◆ BOY DIGITAL</span><span>Tap • Mine • Upgrade</span><span>© 2026 BOY DIGITAL · DEMO</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
